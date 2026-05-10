@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>সুখবাসা</title>
+<style>
+body{font-family:Arial;text-align:center;margin:0;background:#f8f8f8}
+header{background:#d4f5d0;padding:40px}
+.card{background:white;margin:20px;padding:20px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.btn{display:inline-block;background:green;color:white;padding:12px 20px;text-decoration:none;border-radius:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>সুখবাসা</h1>
+<p>ভালোবাসায় সুখে থাকা</p>
+<p>দক্ষিণ কলকাতার বিশ্বস্ত রিয়েল এস্টেট পার্টনার</p>
+</header>
+
+<div class="card">
+<h2>2BHK ফ্ল্যাট - গড়িয়া</h2>
+<p>₹45 লক্ষ</p>
+<a class="btn" href="https://wa.me/918017409573">WhatsApp করুন</a>
+</div>
+
+<div class="card">
+<h2>অফিস স্পেস - ঢাকুরিয়া</h2>
+<p>₹25,000 / মাস</p>
+<a class="btn" href="https://wa.me/918017409573">WhatsApp করুন</a>
+</div>
+
+<div class="card">
+<h2>ভাড়া বাড়ি - টালিগঞ্জ</h2>
+<p>₹15,000 / মাস</p>
+<a class="btn" href="https://wa.me/918017409573">WhatsApp করুন</a>
+</div>
+
+</body>
+</html>
